@@ -8,7 +8,7 @@
 
 Crie uma conta em `POST /auth/registro`, faça login em `POST /auth/login` e cole o token no botão **Authorize** para testar todos os endpoints.
 
-> ⏳ A API está hospedada no plano gratuito do Render e "dorme" depois de 15 minutos sem uso. O primeiro acesso pode levar cerca de um minuto; depois disso, as respostas são rápidas.
+> ✅ A API roda no plano **Starter** do Render: fica sempre ligada, sem demora no primeiro acesso.
 
 > 🚧 **Projeto em desenvolvimento.** Estou construindo esta API em etapas para estudar e praticar desenvolvimento back-end. Acompanhe a evolução no [roadmap](#️-roadmap) e no histórico de commits.
 
